@@ -9,7 +9,7 @@ resource "docker_container" "exam_web_server" {
 
   ports {
     internal = 80
-    external = 8080
+    external = 8081 #updated port from 8080 to 8081
   }
 }
 
